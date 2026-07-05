@@ -1,5 +1,5 @@
 # Welcome
-- 👋 Hi, I’m @teddyyeo, sophomore at Korea University, majoring in smart security
+- 👋 Hi, I’m @teddyyeo, studying at Korea University, majoring in smart security
 - 👀 I’m interested in hacking and AI
 - 🌱 I’m currently learning c, asm, python
 - ✨ I'm studying blockchain(solidity & ethereum)
