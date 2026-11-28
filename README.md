@@ -8,7 +8,7 @@
 
 #### 최근 하고 있는 일
 
-- **AEGI (BoB 15기 팀 프로젝트)**  
+- **[AEGI](https://github.com/AEGI-Inc/aegi-framework) (BoB 15기 팀 프로젝트)**  
   Okta, Google Workspace, Slack, GitHub, Salesforce, Atlassian 등 10개 SaaS의 계정·앱·권한을 하나의 그래프로 묶어 분석하는 플랫폼을 만들고 있습니다. ISMS-P·ISO 27001·개인정보보호법 자동 진단과 SaaS·에이전트 연동 기반 과다 권한(Access Gap) 탐지를 맡았습니다.  
   - KSII ICONI 2026 논문 게재 승인 (공동 1저자) · *No SaaS Is an Island: A Graph Framework for Managing Cross-SaaS Connections*  
   - 특허 출원 (2026.11, 공동 발명)
