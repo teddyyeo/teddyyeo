@@ -29,7 +29,6 @@ Korea University (Smart Security) · BoB 15th · [LinkedIn](https://www.linkedin
 
 ### Earlier work
 
-- **Personal-data exposure scanner** (Toss Securities privacy team, 2024): crawls every internal BI dashboard and detects 9 types of personal data. Unreachable screens are logged separately so "not checked" never passes as "clean".
 - **[RSA-lattice-attack](https://github.com/teddyyeo/RSA-lattice-attack)**: factors 1024-bit RSA from partially leaked bits (Herrmann–May lattice attack).
 - **[malware-classification](https://github.com/teddyyeo/malware-classification)**: 7-family malware classification from static PE features (LightGBM).
 - **[AdvancedEncryptionStandard_C](https://github.com/teddyyeo/AdvancedEncryptionStandard_C)**: NIST AES from scratch in C.
