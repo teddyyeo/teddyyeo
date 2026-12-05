@@ -1,61 +1,60 @@
-### Taewook Yeo (Teddy)
+## Taewook Yeo (Teddy)
 
-Security engineer building **[AEGI](https://github.com/AEGI-Inc/aegi-framework)**: it finds the data-access paths that no single SaaS console shows, across SaaS apps, automations and AI agents.
+Security engineer working on cross-SaaS and AI-agent access control. I turn compliance rules into checks that run on real system data, and I build the tools that do it.
 
-**What AEGI does today**
-
-- Pulls identities, permissions and audit logs from 10 SaaS (Okta, Google Workspace, Microsoft 365, Slack, GitHub, Salesforce, Atlassian, Snowflake, GCP, AWS) into one access graph.
-- Flags *Access Gaps* (access granted through an integration or automation, not through a role anyone reviewed), cross-SaaS threats, and ISMS-P / PIPA / ISO 27001 control failures.
-- An AI investigator answers analyst questions with tool calls over the graph and Splunk logs. The graph does the computing; the model only calls tools and explains. Internal eval: 22/23 log-investigation questions.
-- Live at [dash.aegi.site](https://dash.aegi.site), public demo at [demo.aegi.site](https://demo.aegi.site). A design partner runs the on-prem build on its own tenants.
-
-**Open source**
-
-- CNCF [Cartography](https://github.com/cartography-cncf/cartography): 4 PRs in review, [#3692](https://github.com/cartography-cncf/cartography/pull/3692) Okta tenant values, [#3693](https://github.com/cartography-cncf/cartography/pull/3693) Okta SSO app-to-tenant links, [#3694](https://github.com/cartography-cncf/cartography/pull/3694) Jira Automation rules, [#3695](https://github.com/cartography-cncf/cartography/pull/3695) Google Workspace Apps Script ([tracking issue #3691](https://github.com/cartography-cncf/cartography/issues/3691)).
-- [AEGI-Inc/aegi-framework](https://github.com/AEGI-Inc/aegi-framework): cross-SaaS object/relation model, verification rules and local runtime.
-
-**Also**
-
-- Paper accepted at KSII ICONI 2026 (co-first author): *No SaaS Is an Island: A Graph Framework for Managing Cross-SaaS Connections*. Patent filed (2026.11).
-- Korea University, Smart Security (Privacy minor) · BoB (Best of the Best) 15th · Privacy team intern at Toss Securities (2024).
+[LinkedIn](https://www.linkedin.com/in/taewook-yeo-0b43402b6) · haribozyme@korea.ac.kr · Seoul, Korea
 
 ---
 
-### 여태욱 (Taewook Yeo)
+### Now: AEGI (BoB 15th team project, 2026.07 – present)
 
-고려대학교 스마트보안학부(개인정보보호 융합전공) 재학 중이며, BoB 15기 기업보안 트랙에서 활동하고 있습니다.
+**[AEGI](https://github.com/AEGI-Inc/aegi-framework)** finds the data-access paths that no single SaaS console shows, across SaaS apps, automations and AI agents. I lead most of the engineering across the three team repos.
 
-규제나 인증 기준을 문서에만 두지 않고, 실제 시스템 데이터를 바탕으로 자동으로 점검·통제하는 방법에 관심이 많습니다. 요즘은 AI 에이전트나 여러 SaaS가 서로 연동되면서 생기는 권한 사각지대를 어떻게 파악하고 줄일 수 있을지 고민하며 직접 만들어 보고 있습니다.
+- **Access graph**: pulls identities, permissions and audit logs from 10 SaaS (Okta, Google Workspace, Microsoft 365, Slack, GitHub, Salesforce, Atlassian, Snowflake, GCP, AWS) into one graph.
+- **Access Gaps and threats**: flags access granted through an integration or automation rather than a reviewed role, plus cross-SaaS threat scenarios.
+- **Compliance diagnosis**: checks ISMS-P, ISO 27001 and Korea's PIPA against actual SaaS settings and permissions, with four outcomes (met, not met, manual check, cannot judge) so uncollected checks never count as passing. Each failure links to remediation steps.
+- **AI investigator**: answers analyst questions with tool calls over the graph and Splunk logs. The graph does the computing; the model calls tools and explains. Internal eval: 22/23 log-investigation questions.
+- **Shipped**: live at [dash.aegi.site](https://dash.aegi.site), public demo at [demo.aegi.site](https://demo.aegi.site), on-prem build running at a design partner.
+- **Output**: paper accepted at KSII ICONI 2026 (co-first author), *No SaaS Is an Island: A Graph Framework for Managing Cross-SaaS Connections*; patent filed (2026.11).
 
----
+### Open source
 
-#### 최근 하고 있는 일
+- **CNCF [Cartography](https://github.com/cartography-cncf/cartography)**: 4 PRs in review ([tracking issue #3691](https://github.com/cartography-cncf/cartography/issues/3691))
+  - [#3692](https://github.com/cartography-cncf/cartography/pull/3692) keep Okta target-tenant values from `settings.app`
+  - [#3693](https://github.com/cartography-cncf/cartography/pull/3693) link Okta SSO apps to the tenants they sign users into
+  - [#3694](https://github.com/cartography-cncf/cartography/pull/3694) ingest Jira Automation rules
+  - [#3695](https://github.com/cartography-cncf/cartography/pull/3695) ingest standalone Google Workspace Apps Script projects
+- **[AEGI-Inc/aegi-framework](https://github.com/AEGI-Inc/aegi-framework)**: cross-SaaS object/relation model, verification rules and local runtime.
 
-- **[AEGI](https://github.com/AEGI-Inc/aegi-framework) (BoB 15기 팀 프로젝트)**  
-  Okta, Google Workspace, Slack, GitHub, Salesforce, Atlassian 등 10개 SaaS의 계정·앱·권한을 하나의 그래프로 묶어 분석하는 플랫폼을 만들고 있습니다. ISMS-P·ISO 27001·개인정보보호법 자동 진단과 SaaS·에이전트 연동 기반 과다 권한(Access Gap) 탐지를 맡았습니다.  
-  - KSII ICONI 2026 논문 게재 승인 (공동 1저자) · *No SaaS Is an Island: A Graph Framework for Managing Cross-SaaS Connections*  
-  - 특허 출원 (2026.11, 공동 발명)
-- **CNCF Cartography 오픈소스 기여 (진행 중)**  
-  Okta SDK에서 대상 SaaS 테넌트 값이 누락되는 문제를 실측해 수정하고, Okta SSO 연결·Jira Automation·Google Apps Script 수집 기능을 PR 4건([#3692](https://github.com/cartography-cncf/cartography/pull/3692)–[#3695](https://github.com/cartography-cncf/cartography/pull/3695), 추적 이슈 [#3691](https://github.com/cartography-cncf/cartography/issues/3691))으로 올려 리뷰를 진행 중입니다.
-- **토스증권 개인정보보호팀 인턴 (2024.01 – 2024.02)**  
-  사내 BI·업무 대시보드를 전수 순회하며 계좌·주민등록번호 등 9종 개인정보 노출을 자동 탐지하는 도구를 구현했습니다.
+### Experience
 
----
+**Toss Securities**, Privacy team intern (2024.01 – 2024.02)
+- Built a scanner that crawls every internal BI dashboard and detects 9 types of personal data (account, resident ID, passport and driver's license numbers, phone, email, address, IP). Unreachable screens are logged separately so "not checked" never passes as "clean".
+- Mapped internal policies to ISMS-P, ISO 27001/27017 and regulator self-assessment items.
 
-#### 주요 저장소
+### Education and training
 
-- [cartography (fork)](https://github.com/teddyyeo/cartography) — CNCF Cartography Cross-SaaS 연결·자동화 수집 기여 브랜치
-- [RSA-lattice-attack](https://github.com/teddyyeo/RSA-lattice-attack) — 일부 비트가 노출된 1024-bit RSA 소인수 복구 (Herrmann–May 격자 공격, 2026 암호분석경진대회)
-- [malware-classification](https://github.com/teddyyeo/malware-classification) — PE 정적 특징 기반 악성코드 7종 분류 (LightGBM)
-- [AdvancedEncryptionStandard_C](https://github.com/teddyyeo/AdvancedEncryptionStandard_C) — C로 직접 구현한 NIST AES
-- [minishell](https://github.com/teddyyeo/minishell) — 42서울 C 셸 구현 (파이프·리다이렉션·시그널)
+- **Korea University**, Smart Security, Privacy minor (2021 – 2027.02). GPA 4.1/4.5, Dean's List 5 semesters.
+- **BoB (Best of the Best) 15th**, Enterprise Security track (2026.07 – 2027.03)
+- **Financial Security Institute Academy**: malware unpacking, memory forensics, incident response (2023)
+- **42 Seoul**: C and Bash systems programming, Linux hardening (2022 – 2023)
 
----
+### Awards
 
-#### 관심 분야
+- Chief of Naval Operations Award, Navy Startup Competition (2025), MiliMeter: data pipeline and AI structuring
+- Special Prize, FSI FIESTA cyber threat analysis competition (2022)
+- Silver Medal, British Mathematical Olympiad (2017)
 
-- 개인정보보호법 · 정보보호 관리체계(ISMS-P, ISO 27001) · 정량적 위험관리
-- Cross-SaaS 및 AI 에이전트 위임 권한 통제
-- Python · C · Bash 기반 보안 점검 자동화
+### Selected repositories
 
-Contact: haribozyme@korea.ac.kr
+- [RSA-lattice-attack](https://github.com/teddyyeo/RSA-lattice-attack): factor 1024-bit RSA with partially leaked bits (Herrmann–May lattice attack, 2026 Korean cryptanalysis contest)
+- [malware-classification](https://github.com/teddyyeo/malware-classification): 7-family malware classification from static PE features (LightGBM)
+- [AdvancedEncryptionStandard_C](https://github.com/teddyyeo/AdvancedEncryptionStandard_C): NIST AES from scratch in C
+- [minishell](https://github.com/teddyyeo/minishell): Unix shell in C with pipes, redirection and signals
+
+### Skills
+
+- **Security and compliance**: ISMS-P, ISO 27001:2022, PIPA, SaaS identity (SSO, OAuth, SCIM), Splunk SPL
+- **Engineering**: TypeScript, Python, C, Bash, Cloudflare Workers and D1
+- **AI**: LLM tool calling, eval sets with ground truth, cited retrieval, running coding agents in parallel
+- **Languages**: English (TOEIC 990, OPIc AL), Korean (native)
