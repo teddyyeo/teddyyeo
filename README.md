@@ -1,3 +1,26 @@
+### Taewook Yeo (Teddy)
+
+Security engineer building **[AEGI](https://github.com/AEGI-Inc/aegi-framework)**: it finds the data-access paths that no single SaaS console shows, across SaaS apps, automations and AI agents.
+
+**What AEGI does today**
+
+- Pulls identities, permissions and audit logs from 10 SaaS (Okta, Google Workspace, Microsoft 365, Slack, GitHub, Salesforce, Atlassian, Snowflake, GCP, AWS) into one access graph.
+- Flags *Access Gaps* (access granted through an integration or automation, not through a role anyone reviewed), cross-SaaS threats, and ISMS-P / PIPA / ISO 27001 control failures.
+- An AI investigator answers analyst questions with tool calls over the graph and Splunk logs. The graph does the computing; the model only calls tools and explains. Internal eval: 22/23 log-investigation questions.
+- Live at [dash.aegi.site](https://dash.aegi.site), public demo at [demo.aegi.site](https://demo.aegi.site). A design partner runs the on-prem build on its own tenants.
+
+**Open source**
+
+- CNCF [Cartography](https://github.com/cartography-cncf/cartography): 4 PRs in review, [#3692](https://github.com/cartography-cncf/cartography/pull/3692) Okta tenant values, [#3693](https://github.com/cartography-cncf/cartography/pull/3693) Okta SSO app-to-tenant links, [#3694](https://github.com/cartography-cncf/cartography/pull/3694) Jira Automation rules, [#3695](https://github.com/cartography-cncf/cartography/pull/3695) Google Workspace Apps Script ([tracking issue #3691](https://github.com/cartography-cncf/cartography/issues/3691)).
+- [AEGI-Inc/aegi-framework](https://github.com/AEGI-Inc/aegi-framework): cross-SaaS object/relation model, verification rules and local runtime.
+
+**Also**
+
+- Paper accepted at KSII ICONI 2026 (co-first author): *No SaaS Is an Island: A Graph Framework for Managing Cross-SaaS Connections*. Patent filed (2026.11).
+- Korea University, Smart Security (Privacy minor) · BoB (Best of the Best) 15th · Privacy team intern at Toss Securities (2024).
+
+---
+
 ### 여태욱 (Taewook Yeo)
 
 고려대학교 스마트보안학부(개인정보보호 융합전공) 재학 중이며, BoB 15기 기업보안 트랙에서 활동하고 있습니다.
